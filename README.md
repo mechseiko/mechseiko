@@ -13,6 +13,8 @@
 
 **[Hackeral](https://hackeral.tech)** — Every Hackathon in Nigeria. Track. Add to Calender. Know which is around you.
 
+**[Alms](https://getalms.xyz)** — Alms keeps the donation flyers, bank and account number of whatsApp donation fliers, in one list on your phone.
+
 **[Logit](https://uselogit.cv)** — Software that writes SIWES, SWEP and IT logbooks plus project and school reports from the work you actually did.
 
 **[ZiConvert](https://ziconvert.vercel.app)** — Image to DXF Conversion Software for lasercut.
