@@ -1,4 +1,4 @@
-# 👨‍💻 Abdulqoyum Amuda | Software & AI Engineer
+<img width="539" height="149" alt="image" src="https://github.com/user-attachments/assets/02ccba6b-141d-43a8-a224-f46662c6d21c" /># 👨‍💻 Abdulqoyum Amuda | Software & AI Engineer
 
 ![Profile Views](https://komarev.com/ghpvc/?username=mechseiko&color=brightgreen)  
 ![GitHub Followers](https://img.shields.io/github/followers/mechseiko?style=social)  
@@ -16,6 +16,8 @@
 **[Alms](https://getalms.xyz)** — Alms keeps the donation flyers, bank and account number of whatsApp donation fliers, in one list on your phone.
 
 **[Logit](https://uselogit.cv)** — Software that writes SIWES, SWEP and IT logbooks plus project and school reports from the work you actually did.
+
+**[Deep Dive](https://dshdeepdive.vercel.app)** — Voice control for DeepSeek Harness — say a command and a whale cursor opens, scrolls and clicks its way through the UI.
 
 **[ZiConvert](https://ziconvert.vercel.app)** — Image to DXF Conversion Software for lasercut.
 
