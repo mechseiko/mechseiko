@@ -1,4 +1,4 @@
-<img width="539" height="149" alt="image" src="https://github.com/user-attachments/assets/02ccba6b-141d-43a8-a224-f46662c6d21c" /># 👨‍💻 Abdulqoyum Amuda | Software & AI Engineer
+# 👨‍💻 Abdulqoyum Amuda | Software & AI Engineer
 
 ![Profile Views](https://komarev.com/ghpvc/?username=mechseiko&color=brightgreen)  
 ![GitHub Followers](https://img.shields.io/github/followers/mechseiko?style=social)  
